@@ -1,0 +1,113 @@
+.solutions {
+  padding: 2rem 0;
+  overflow-x: hidden;
+}
+
+.solutions-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 60px auto;
+  padding: 0 1rem;
+}
+
+.section-title {
+  font-size: 3.2rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.underline {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  margin: 0 auto 60px 0;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.underline:hover {
+  width: 180px;
+}
+
+.solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.solution-card-wrapper {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 200px;
+}
+
+.solution-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.solution-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+  border-radius: 10px;
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(
+    to top,
+    rgba(40, 80, 129, 0.7),
+    rgba(53, 104, 166, 0.3),
+    rgba(53, 104, 166, 0.1)
+  );
+  transition: background 0.3s ease;
+}
+
+.card-overlay h3 {
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0 15px;
+  text-shadow: 1px 1px 11px rgb(20, 40, 63);
+  transition: color 0.4s ease;
+}
+
+/* Hover Effects */
+.solution-card:hover img {
+  transform: scale(1.08);
+}
+
+.solution-card:hover .card-overlay h3 {
+  color: #3898ff;
+}
+
+@media (max-width: 475px) {
+  .solutions {
+    padding: 0, 3rem 0;
+  }
+  .solutions-container {
+    width: 80%;
+    margin: 60px auto;
+  }
+}

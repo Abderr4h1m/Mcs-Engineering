@@ -1,0 +1,145 @@
+.partnes-section {
+  padding: 90px 20px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+}
+
+.container {
+  overflow-x: hidden; /* Added */
+  max-width: 1200px; /* Changed from 70% */
+  background: none;
+  width: 100%;
+  margin: 20px auto;
+  padding: 0 1rem;
+}
+
+.partnes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* fixed to 2 columns */
+  gap: 3rem;
+  align-items: center;
+  justify-items: center;
+}
+
+.partne-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.section-title-blue {
+  font-size: 3.2rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  background: linear-gradient(
+    to bottom,
+    rgb(217, 217, 218),
+    rgb(255, 255, 255)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.underline-blue {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(
+    to bottom,
+    rgb(217, 217, 218),
+    rgb(255, 255, 255)
+  );
+  margin: 0 auto 60px 0;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.underline-blue:hover {
+  width: 180px;
+}
+
+.partne-card:hover {
+  transform: translateY(-5px);
+}
+
+.partne-logo-container {
+  width: 100%; /* Full width */
+  height: 150px; /* Increased height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.partne-logo {
+  max-width: 80%;
+  max-height: 140px; /* Increased max height */
+  object-fit: contain;
+  opacity: 0.85;
+  transition: all 0.3s ease;
+}
+
+.partne-card:hover .partne-logo {
+  opacity: 1;
+}
+
+.partne-name {
+  margin-top: 0.8rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 500;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+  .partnes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .partnes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1rem;
+  }
+
+  .partne-logo-container {
+    height: 80px;
+    padding: 0.8rem;
+  }
+
+  .partne-name {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 490px) {
+  .container {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+
+  .partnes-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 1rem;
+  }
+
+  .section-title-blue {
+    font-size: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .partne-name {
+    display: none;
+  }
+}

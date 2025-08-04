@@ -1,0 +1,88 @@
+/* links.css */
+
+.nav-wrapperr {
+  font-family: "Poppins", sans-serif;
+  background-color: #fff;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  position: relative;
+  top: 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.nav-linkss {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.nav-link {
+  position: relative;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: #333;
+  font-weight: 500;
+  font-size: 0.9rem;
+  padding: 0.1rem 0;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #1c78da;
+}
+
+.link-underline {
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #1c78da;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover .link-underline {
+  width: 100%;
+}
+
+/* Active link state */
+.nav-link.active {
+  color: #1c78da;
+}
+
+.nav-link.active .link-underline {
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .nav-linkss {
+    gap: 1.5rem;
+    padding: 0 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+    padding: 0.3rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-link {
+    padding: 0.3rem 0;
+  }
+  .nav-linkss {
+    font-size: 0.2rem;
+    gap: 1rem;
+  }
+
+  .nav-wrapper {
+    padding: 1rem 0;
+  }
+}

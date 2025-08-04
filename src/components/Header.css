@@ -1,0 +1,202 @@
+.slider-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  height: 100vh;
+  max-height: 800px;
+}
+
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.slide-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  animation: zoomInOut 10s infinite ease-in-out;
+}
+
+.gradient-overlayes {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(47, 91, 145, 0.363),
+    rgba(64, 121, 190, 0.5)
+  );
+  opacity: 0.7;
+}
+
+@keyframes zoomInOut {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.slide-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 12px rgba(0, 0, 0, 0.658);
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 80%;
+  animation: fadeIn 1s ease-out;
+}
+
+.slide-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.slide-content p {
+  font-size: 1.2rem;
+  margin-bottom: 0;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+.nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(42, 82, 130, 0.007);
+  color: #f5f5f5;
+  border: none;
+  padding: 1rem;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.nav-button:hover {
+  background: rgba(28, 119, 217, 0.459);
+  transform: translateY(-50%);
+}
+
+.prev {
+  left: 30px;
+}
+
+.next {
+  right: 30px;
+}
+
+.dot-indicator {
+  position: absolute;
+  bottom: 30px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  z-index: 11;
+}
+
+.dot {
+  width: 40px;
+  height: 6px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 3px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.dot.active {
+  background-color: white;
+  width: 50px;
+}
+
+@media (max-width: 768px) {
+  .slide-content h2 {
+    font-size: 1.8rem;
+  }
+
+  .slide-content p {
+    font-size: 1rem;
+  }
+
+  .nav-button {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .prev {
+    left: 15px;
+  }
+
+  .next {
+    right: 15px;
+  }
+}
+
+.underButtons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding: 4rem 0;
+}
+
+.underButtons button {
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  border: none;
+  color: #f5f5f5;
+  padding: 0.6rem 1rem;
+  border-radius: 5px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  transition: all 0.5s;
+}
+
+.underButtons button:hover {
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+}
+
+@media (max-width: 475px) {
+  .underButtons {
+    padding: 3rem 0;
+  }
+  .underButtons button {
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,104 @@
+.produits {
+  padding: 80px 20px;
+  overflow-x: hidden; /* Added */
+  background-color: white;
+}
+
+.produits-conteneur {
+  max-width: 1200px; /* Changed from 70% */
+  width: 100%;
+  margin: 60px auto;
+  padding: 0 1rem;
+}
+
+.titre-section {
+  font-size: 3rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.soulignement {
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  margin: 0 auto 50px 0;
+  border-radius: 2px;
+  transition: all 0.3s;
+}
+
+.soulignement:hover {
+  width: 180px;
+}
+
+.grille-produits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.carte-produit {
+  text-align: center;
+  border-radius: 10px;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.contenu-carte {
+  overflow: hidden;
+  height: 200px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.contenu-carte img {
+  transition: transform 0.5s ease;
+  width: 80%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carte-produit h3 {
+  margin: 12px 0 6px;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 1.2rem;
+  transition: all 0.3s;
+}
+
+.carte-produit:hover {
+  transform: translateY(-5px);
+}
+
+.carte-produit:hover .contenu-carte img {
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .produits {
+    padding: 60px 15px;
+  }
+
+  .titre-section {
+    font-size: 2rem;
+  }
+
+  .soulignement {
+    margin-bottom: 30px;
+  }
+
+  .grille-produits {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 475px) {
+  .produits-conteneur {
+    width: 80%;
+  }
+}

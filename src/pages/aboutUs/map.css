@@ -1,0 +1,21 @@
+.map-wrapper {
+  padding: 40px 20px;
+  background: linear-gradient(to bottom, #1c78da, #1666bb);
+  text-align: center;
+  margin: 0px 0;
+}
+
+.map-title {
+  color: #fff;
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.map-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
